@@ -27,7 +27,7 @@
     <a href="https://www.curseforge.com/minecraft/mc-mods/extended-terminal" target="_blank">
       <img alt="CurseForge Downloads" src="https://img.shields.io/curseforge/dt/1476701?style=flat-square&logo=curseforge&color=f16436">
     </a>
-    <a href="https://modrinth.com/mod/extended-terminal" target="_blank">
+    <a href="https://modrinth.com/mod/ae2-fluid-crafting-terminal" target="_blank">
       <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/ae2-fluid-crafting-terminal?style=flat-square&logo=modrinth&color=00af5c">
     </a>
   <img alt="GitHub License" src="https://img.shields.io/github/license/mc-myo-s-mod/ExtendedTerminal?style=flat-square">

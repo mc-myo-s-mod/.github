@@ -1,4 +1,14 @@
 # Myo's Mods
+## AE2 Fluid Crafting Terminal
+<p align="start">
+    <a href="https://www.curseforge.com/minecraft/mc-mods/myotus-lib" target="_blank">
+      <img alt="CurseForge Downloads" src="https://img.shields.io/curseforge/dt/1496024?style=flat-square&logo=curseforge&color=f16436">
+    </a>
+    <a href="https://modrinth.com/mod/myotus-lib" target="_blank">
+      <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/myotus-lib?style=flat-square&logo=modrinth&color=00af5c">
+    </a>
+  <img alt="GitHub License" src="https://img.shields.io/github/license/mc-myo-s-mod/myotus?style=flat-square">
+</p>
 
 ## Extended Terminal
 <p align="start">

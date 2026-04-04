@@ -1,5 +1,5 @@
 # Myo's Mods
-## AE2 Fluid Crafting Terminal
+## Myotus
 <p align="start">
     <a href="https://www.curseforge.com/minecraft/mc-mods/myotus-lib" target="_blank">
       <img alt="CurseForge Downloads" src="https://img.shields.io/curseforge/dt/1496024?style=flat-square&logo=curseforge&color=f16436">

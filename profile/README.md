@@ -8,6 +8,9 @@
       <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/myotus-lib?style=flat-square&logo=modrinth&color=00af5c">
     </a>
   <img alt="GitHub License" src="https://img.shields.io/github/license/mc-myo-s-mod/myotus?style=flat-square">
+    <a href="https://central.sonatype.com/artifact/me.myogoo/myotus" target="_blank"> 
+    <img alt="SSEC Maven Central" src="https://img.shields.io/maven-central/v/me.myogoo/myotus?style=flat-square">
+  </a>
 </p>
 
 ## Extended Terminal
